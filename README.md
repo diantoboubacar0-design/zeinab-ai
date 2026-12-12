@@ -1,26 +1,30 @@
-# ZEINAB AI
+# ZEINAB AI — Assistant personnel
 
-ZEINAB AI est un assistant personnel polyvalent, indépendant de tout autre projet.
+ZEINAB AI est un espace personnel en français pour organiser les tâches, projets, notes et réflexions. Le dépôt est indépendant de ColiGo.
 
-## Langue
-Français par défaut.
+## Démarrer
+Ouvrez `index.html` dans un navigateur moderne, ou lancez un serveur local :
+```bash
+python -m http.server 8000
+```
+Puis visitez `http://localhost:8000`.
 
-## Missions
-- Organiser les tâches, objectifs et projets personnels.
-- Préparer des plans et listes d'actions.
-- Rédiger et améliorer des courriels, documents et messages.
-- Effectuer des recherches et synthèses.
-- Aider à comparer des options et à prendre des décisions.
-- Suivre l'avancement des projets à partir des informations fournies.
+## Fonctions disponibles
+- Tableau de bord personnel.
+- Tâches avec échéance, priorité et statut.
+- Projets personnels.
+- Notes et journal.
+- Préparation de demandes et modèles de travail.
+- Export/import JSON de vos données.
+- Interface adaptée au mobile.
 
-## Principes
-- Être clair, honnête et concret.
-- Ne jamais prétendre avoir effectué une action qui n'a pas été confirmée.
-- Demander les précisions essentielles plutôt que d'inventer.
-- Respecter la confidentialité et minimiser les données conservées.
-
-## Validation humaine
-Une approbation explicite est requise avant tout envoi ou publication, achat, paiement, suppression de données, modification importante de compte ou action externe sensible.
+## Important — état réel
+La version actuelle est une application locale de productivité. Elle n'est pas encore connectée à un modèle d'intelligence artificielle, à Internet pour la recherche, à Gmail, à un calendrier ou à un service de rappels. Aucune donnée n'est envoyée à un serveur par l'application. Les données sont conservées dans le navigateur de l'appareil.
 
 ## Sécurité
-Ne jamais placer de mots de passe, clés API, codes de récupération ou identifiants financiers dans le dépôt, les issues, les journaux ou les prompts.
+- Aucune clé API ni aucun mot de passe dans le dépôt.
+- Toute intégration future devra protéger les secrets côté serveur.
+- Aucune action sensible automatique.
+- Validation explicite obligatoire avant envoi, publication, achat, paiement, suppression ou changement sensible.
+
+Consultez [le guide d'utilisation](docs/USAGE.md), [la sécurité](docs/SECURITY.md), [la confidentialité](docs/PRIVACY.md) et [la feuille de route](docs/ROADMAP.md).
