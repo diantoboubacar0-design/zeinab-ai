@@ -19,7 +19,7 @@ Puis visitez `http://localhost:8000`.
 - Interface adaptée au mobile.
 
 ## Important — état réel
-La version actuelle est une application locale de productivité. Elle n'est pas encore connectée à un modèle d'intelligence artificielle, à Internet pour la recherche, à Gmail, à un calendrier ou à un service de rappels. Aucune donnée n'est envoyée à un serveur par l'application. Les données sont conservées dans le navigateur de l'appareil.
+La version actuelle propose un espace de productivité et une connexion facultative à un modèle Ollama installé sur le même ordinateur. Aucun abonnement ni clé API n'est nécessaire. Les messages envoyés à ZEINAB sont transmis à l'instance Ollama locale. La recherche web, Gmail, le calendrier et les rappels en arrière-plan ne sont pas encore intégrés. Les données de tâches restent dans le navigateur.
 
 ## Sécurité
 - Aucune clé API ni aucun mot de passe dans le dépôt.
@@ -27,4 +27,4 @@ La version actuelle est une application locale de productivité. Elle n'est pas 
 - Aucune action sensible automatique.
 - Validation explicite obligatoire avant envoi, publication, achat, paiement, suppression ou changement sensible.
 
-Consultez [le guide d'utilisation](docs/USAGE.md), [la sécurité](docs/SECURITY.md), [la confidentialité](docs/PRIVACY.md) et [la feuille de route](docs/ROADMAP.md).
+Consultez [le guide de connexion IA locale](docs/LOCAL_AI.md), [le guide d'utilisation](docs/USAGE.md), [la sécurité](docs/SECURITY.md), [la confidentialité](docs/PRIVACY.md) et [la feuille de route](docs/ROADMAP.md).
