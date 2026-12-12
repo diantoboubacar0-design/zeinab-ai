@@ -36,6 +36,15 @@ Ne configure jamais une origine publique avec `*` sur un ordinateur contenant de
 4. Clique sur « Tester la connexion ».
 5. Sélectionne un modèle installé et écris ton message.
 
+## 5. Parler avec ZEINAB
+
+Dans « Espace assistant », les commandes vocales permettent :
+- d'appuyer sur « Parler » et de dicter un message en français ;
+- de relire à voix haute les réponses de ZEINAB avec la voix disponible dans le navigateur ;
+- d'arrêter immédiatement la lecture vocale.
+
+Autorise l'accès au microphone lorsque le navigateur le demande. Utilise de préférence une version récente de Chrome ou Edge et ouvre le site en HTTPS ou depuis localhost. La disponibilité de la dictée dépend du navigateur et du système. Sur Chrome, la reconnaissance vocale peut utiliser un service de reconnaissance du navigateur et nécessiter Internet ; elle n'est donc pas garantie 100 % hors ligne. La lecture des réponses utilise la synthèse vocale du navigateur et les voix installées sur l'appareil. Le modèle qui rédige les réponses reste Ollama en local.
+
 ## Confidentialité et limites
 
 - Les messages de cette conversation sont envoyés à Ollama sur `localhost`, pas à un service cloud.
