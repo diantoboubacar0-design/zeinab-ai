@@ -15,9 +15,10 @@
 - [ ] Tests automatisés et audit d'accessibilité sur navigateurs réels.
 
 ## Phase 3 — Véritable intelligence artificielle
-- [ ] Choisir et autoriser explicitement un fournisseur IA.
-- [ ] Créer un backend sécurisé pour protéger les clés API.
-- [ ] Ajouter conversation, historique contrôlable et suppression.
+- [x] Ajouter une connexion facultative à Ollama local, sans clé API ni abonnement.
+- [x] Ajouter une conversation locale avec effacement manuel de l'historique en mémoire.
+- [ ] Tester la connexion sur les navigateurs et appareils cibles.
+- [ ] Évaluer séparément les options IA gratuites, sans activer de service payant.
 - [ ] Recherche web avec liens et sources vérifiables.
 - [ ] Rédaction et analyse assistées par IA.
 
