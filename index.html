@@ -1,0 +1,37 @@
+<!doctype html>
+<html lang="fr">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width,initial-scale=1">
+  <meta name="theme-color" content="#111827">
+  <meta name="description" content="ZEINAB AI — votre espace personnel pour organiser vos tâches, projets et idées.">
+  <title>ZEINAB AI — Assistant personnel</title>
+  <link rel="manifest" href="manifest.webmanifest">
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+  <div class="app-shell">
+    <aside class="sidebar">
+      <a class="brand" href="#" aria-label="ZEINAB AI accueil"><span class="brand-mark">Z</span><span>ZEINAB <small>ASSISTANT PERSONNEL</small></span></a>
+      <div class="nav-label">ESPACE PERSONNEL</div>
+      <nav id="navigation">
+        <button class="nav-item active" data-view="home"><span>⌂</span> Vue d'ensemble</button>
+        <button class="nav-item" data-view="tasks"><span>✓</span> Mes tâches</button>
+        <button class="nav-item" data-view="projects"><span>▦</span> Mes projets</button>
+        <button class="nav-item" data-view="notes"><span>▤</span> Notes & idées</button>
+        <button class="nav-item" data-view="journal"><span>◷</span> Journal</button>
+        <button class="nav-item" data-view="assistant"><span>✧</span> Espace assistant</button>
+      </nav>
+      <div class="sidebar-bottom"><span class="status-dot"></span> Espace privé sur cet appareil</div>
+    </aside>
+    <main class="main">
+      <header class="topbar"><div><div class="eyebrow" id="today-label">VOTRE ESPACE</div><h1 id="page-title">Bonjour !</h1></div><button class="avatar" title="ZEINAB AI">Z</button></header>
+      <section id="view" aria-live="polite"></section>
+      <footer>ZEINAB AI <span>•</span> Vos données restent dans le navigateur de cet appareil.</footer>
+    </main>
+  </div>
+  <dialog id="task-dialog" class="modal"><form id="task-form" method="dialog"><div class="modal-head"><h2>Nouvelle tâche</h2><button type="button" class="icon-button" data-close>✕</button></div><label for="task-title">Que devez-vous faire ?</label><input id="task-title" required maxlength="120" placeholder="Ex. Appeler le fournisseur"><div class="form-row"><div><label for="task-date">Échéance</label><input id="task-date" type="date"></div><div><label for="task-priority">Priorité</label><select id="task-priority"><option value="normale">Normale</option><option value="haute">Haute</option><option value="basse">Basse</option></select></div></div><label for="task-project">Projet (facultatif)</label><input id="task-project" maxlength="80" placeholder="Nom du projet"><button class="primary full" type="submit">Ajouter la tâche</button></form></dialog>
+  <dialog id="project-dialog" class="modal"><form id="project-form" method="dialog"><div class="modal-head"><h2>Nouveau projet</h2><button type="button" class="icon-button" data-close>✕</button></div><label for="project-name">Nom du projet</label><input id="project-name" required maxlength="100" placeholder="Ex. Lancer mon activité"><label for="project-description">Description</label><textarea id="project-description" rows="3" maxlength="500" placeholder="Quel est votre objectif ?"></textarea><button class="primary full" type="submit">Créer le projet</button></form></dialog>
+  <script src="app.js" defer></script>
+</body>
+</html>
